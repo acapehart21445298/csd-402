@@ -11,22 +11,22 @@ private double radius = 6;
 private String color = "white";
 
 public Fan() {
-    setSpeed(STOPPED);
-    setOn(false);
-    setRadius(6);
-    setColor("white");
+    this.setSpeed(STOPPED);
+    this.setOn(false);
+    this.setRadius(6);
+    this.setColor("white");
 }
 
 public Fan(int speed, boolean on, double radius, String color) {
-    setSpeed(speed);
-    setOn(on);
-    setRadius(radius);
-    setColor(color);
+    this.setSpeed(speed);
+    this.setOn(on);
+    this.setRadius(radius);
+    this.setColor(color);
 }
 
 // Getter and setter for speed
 public int getSpeed() {
-    return speed;
+    return this.speed;
 }
 
 public void setSpeed(int speed) {
@@ -39,7 +39,7 @@ public void setSpeed(int speed) {
 
 // Getter and setter for on
 public boolean isOn() {
-    return on;
+    return this.on;
 }
 
 public void setOn(boolean on) {
@@ -48,7 +48,7 @@ public void setOn(boolean on) {
 
 // Getter and setter for radius
 public double getRadius() {
-    return radius;
+    return this.radius;
 }
 
 public void setRadius(double radius) {
@@ -61,7 +61,7 @@ public void setRadius(double radius) {
 
 // Getter and setter for color
 public String getColor() {
-    return color;
+    return this.color;
 }
 
 public void setColor(String color) {
@@ -76,7 +76,7 @@ public void setColor(String color) {
 public String toString() {
     String speedDescription;
 
-    if (speed == STOPPED) {
+    if (this.speed == STOPPED) {
         speedDescription = "STOPPED";
     } else if (speed == SLOW) {
         speedDescription = "SLOW";
@@ -87,9 +87,9 @@ public String toString() {
     }
 
     return "Speed: " + speedDescription
-            + ", On: " + on
-            + ", Radius: " + radius
-            + ", Color: " + color;
+        + ", On: " + this.on
+        + ", Radius: " + this.radius
+        + ", Color: " + this.color;
 }
 
 public static void main(String[] args) {
